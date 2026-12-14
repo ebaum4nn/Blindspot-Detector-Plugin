@@ -1,0 +1,35 @@
+#bsd-app { display: grid; grid-template-columns: minmax(260px, 1fr) 2fr; gap: 16px; }
+#bsd-app[hidden] { display: none; }
+#bsd-list, #bsd-panel { max-height: 80vh; overflow: auto; margin: 0; }
+#bsd-list button { display: block; width: 100%; text-align: left; background: #fff; border: 1px solid #c3c4c7; padding: 8px; cursor: pointer; }
+#bsd-list button > * { display: block; overflow-wrap: anywhere; }
+#bsd-list .is-selected button { border-color: #2271b1; box-shadow: inset 4px 0 0 #2271b1; }
+#bsd-list .is-saved strong::after { content: " (saved)"; color: #008a20; }
+#bsd-panel { background: #fff; border: 1px solid #c3c4c7; padding: 0 16px 16px; }
+#bsd-panel pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f6f7f7; padding: 8px; max-height: 240px; overflow: auto; }
+#bsd-panel textarea { width: 100%; font-family: monospace; }
+#bsd-panel del { background: #ffd7d5; }
+#bsd-panel ins { background: #ccffd8; text-decoration: none; }
+@media (max-width: 960px) { #bsd-app { grid-template-columns: 1fr; } }
+#bsd-warning { grid-column: 1 / -1; margin: 0; padding: 10px 12px; background: #fcf0f1; border-left: 4px solid #d63638; color: #8a2424; font-size: 14px; }
+#bsd-panel .bsd-view { background: #f6f7f7; border: 1px solid #c3c4c7; padding: 8px 12px; max-height: 320px; overflow: auto; overflow-wrap: anywhere; }
+#bsd-panel .bsd-view img { max-width: 120px; height: auto; }
+#bsd-panel .bsd-view td, #bsd-panel .bsd-view th { border: 1px solid #c3c4c7; padding: 4px 8px; }
+#bsd-panel .bsd-plain { white-space: pre-wrap; }
+#bsd-panel [contenteditable] { background: #fff; outline: 1px dashed #a7aaad; }
+#bsd-panel [contenteditable]:focus { outline: 2px solid #2271b1; }
+#bsd-settings { background: #fff; border: 1px solid #c3c4c7; padding: 0 16px; margin-top: 12px; }
+#bsd-settings[open] { padding-bottom: 16px; }
+#bsd-settings summary { cursor: pointer; font-weight: 600; font-size: 14px; padding: 12px 0; }
+#bsd-about { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; background: #fff; border: 1px solid #c3c4c7; padding: 16px; font-size: 12px; }
+#bsd-features, #bsd-limits { border-left: 4px solid #00a32a; padding-left: 12px; }
+#bsd-limits { border-left-color: #dba617; }
+#bsd-about ul { list-style: disc; margin: 4px 0 0 18px; }
+#bsd-about li { margin: 0; }
+@media (max-width: 782px) { #bsd-about { grid-template-columns: 1fr; } }
+#bsd-list li[hidden] { display: none; }
+#bsd-recent { background: #fff; border: 1px solid #c3c4c7; padding: 0 16px; }
+#bsd-recent summary { cursor: pointer; font-weight: 600; font-size: 14px; padding: 12px 0; }
+#bsd-recent pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f6f7f7; padding: 8px; max-height: 120px; overflow: auto; }
+#bsd-recent del { background: #ffd7d5; }
+#bsd-recent ins { background: #ccffd8; text-decoration: none; }
